@@ -150,7 +150,7 @@ if(ANDROID)
             PRIVATE ${COCOS2DX_ROOT_PATH}/cocos/audio/include/)
 
     setup_cocos_app_config(${APP_NAME})
-   -- return()
+   # return()
 endif()
 
 # ============================================================
