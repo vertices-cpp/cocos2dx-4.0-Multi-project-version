@@ -150,7 +150,7 @@ if(ANDROID)
             PRIVATE ${COCOS2DX_ROOT_PATH}/cocos/audio/include/)
 
     setup_cocos_app_config(${APP_NAME})
-    return()
+   -- return()
 endif()
 
 # ============================================================
@@ -161,11 +161,11 @@ foreach(MOD_DIR ${APP_MODULE_DIRS})
     get_filename_component(MOD_DIR_ABS "${MOD_DIR}" ABSOLUTE)
 
     if(MOD_DIR_NAME STREQUAL "Classes")
-        set(MOD_NAME "game_test")
+        set(MOD_NAME ${APP_NAME})
         set(RES_SUFFIX "")
     else()
         string(REGEX REPLACE "^Classes_" "" MOD_SUFFIX "${MOD_DIR_NAME}")
-        set(MOD_NAME "game_test_${MOD_SUFFIX}")
+        set(MOD_NAME "${APP_NAME}_${MOD_SUFFIX}")
         string(REGEX REPLACE "^Classes_" "" RES_SUFFIX "${MOD_DIR_NAME}")
     endif()
 
