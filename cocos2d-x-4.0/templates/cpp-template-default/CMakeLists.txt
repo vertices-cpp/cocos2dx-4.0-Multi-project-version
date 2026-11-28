@@ -25,7 +25,7 @@
 
 cmake_minimum_required(VERSION 3.12)
 
-set(APP_NAME game_test)
+set(APP_NAME HelloCpp)
 project(${APP_NAME})
 
 if(XCODE)
